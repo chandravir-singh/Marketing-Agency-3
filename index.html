@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowthPulse Marketing | Data-Driven Marketing Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .client-logo:hover {
+            filter: grayscale(0);
+            transform: scale(1.05);
+        }
+        
+        .benefit-item:hover .benefit-icon {
+            background-color: #2563eb;
+            color: white;
+        }
+        
+        .nav-link::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background: #2563eb;
+            transition: width .3s;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .offer-card:before {
+            content: 'POPULAR';
+            position: absolute;
+            top: -12px;
+            right: 20px;
+            background: #f59e0b;
+            color: white;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 4px 12px;
+            border-radius: 20px;
+            transform: rotate(5deg);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold text-blue-600">Growth<span class="text-blue-800">Pulse</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-4">
+                        <a href="#home" class="nav-link px-3 py-2 text-sm font-medium text-gray-900 hover:text-blue-600">Home</a>
+                        <a href="#services" class="nav-link px-3 py-2 text-sm font-medium text-gray-900 hover:text-blue-600">Services</a>
+                        <a href="#offers" class="nav-link px-3 py-2 text-sm font-medium text-gray-900 hover:text-blue-600">Offers</a>
+                        <a href="#clients" class="nav-link px-3 py-2 text-sm font-medium text-gray-900 hover:text-blue-600">Clients</a>
+                        <a href="#benefits" class="nav-link px-3 py-2 text-sm font-medium text-gray-900 hover:text-blue-600">Benefits</a>
+                        <a href="#contact" class="nav-link px-3 py-2 text-sm font-medium text-gray-900 hover:text-blue-600">Contact</a>
+                        <a href="#consultation" class="px-4 py-2 text-sm font-medium text-white bg-blue-600 rounded-md hover:bg-blue-700 transition">Free Consultation</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-900 hover:text-white hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500" aria-controls="mobile-menu" aria-expanded="false" onclick="toggleMobileMenu()">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white shadow-lg">
+                <a href="#home" class="block px-3 py-2 text-base font-medium text-gray-900 hover:bg-blue-50 rounded-md">Home</a>
+                <a href="#services" class="block px-3 py-2 text-base font-medium text-gray-900 hover:bg-blue-50 rounded-md">Services</a>
+                <a href="#offers" class="block px-3 py-2 text-base font-medium text-gray-900 hover:bg-blue-50 rounded-md">Offers</a>
+                <a href="#clients" class="block px-3 py-2 text-base font-medium text-gray-900 hover:bg-blue-50 rounded-md">Clients</a>
+                <a href="#benefits" class="block px-3 py-2 text-base font-medium text-gray-900 hover:bg-blue-50 rounded-md">Benefits</a>
+                <a href="#contact" class="block px-3 py-2 text-base font-medium text-gray-900 hover:bg-blue-50 rounded-md">Contact</a>
+                <a href="#consultation" class="block px-3 py-2 text-base font-medium text-white bg-blue-600 rounded-md hover:bg-blue-700">Free Consultation</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient text-white py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6">Data-Driven Marketing That Delivers Results</h1>
+                    <p class="text-xl mb-8 opacity-90">We help businesses grow through strategic digital marketing solutions tailored to your unique goals and audience.</p>
+                    <div class="flex space-x-4">
+                        <a href="#consultation" class="px-8 py-3 bg-white text-blue-600 font-medium rounded-lg hover:bg-blue-50 transition">Get Started</a>
+                        <a href="#services" class="px-8 py-3 border-2 border-white text-white font-medium rounded-lg hover:bg-white hover:text-blue-600 transition">Our Services</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://placehold.co/800x500" alt="Marketing team analyzing data on digital dashboard with graphs and analytics in modern office" class="rounded-lg shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-blue-600 mb-2">250+</div>
+                    <div class="text-gray-600 font-medium">Happy Clients</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-blue-600 mb-2">158%</div>
+                    <div class="text-gray-600 font-medium">Avg. ROI Increase</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-blue-600 mb-2">5M+</div>
+                    <div class="text-gray-600 font-medium">Leads Generated</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-blue-600 mb-2">10+</div>
+                    <div class="text-gray-600 font-medium">Years Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Our Core Services</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Comprehensive marketing solutions designed to grow your business</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-ad text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Digital Advertising</h3>
+                    <p class="text-gray-600 text-center">Targeted PPC campaigns across Google, Facebook, Instagram, LinkedIn and other platforms to drive qualified leads.</p>
+                </div>
+                
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-search-dollar text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">SEO Optimization</h3>
+                    <p class="text-gray-600 text-center">Comprehensive SEO strategies to improve your organic rankings and drive sustainable traffic growth.</p>
+                </div>
+                
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-envelope-open-text text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Email Marketing</h3>
+                    <p class="text-gray-600 text-center">Automated email sequences and nurturing campaigns to convert leads into loyal customers.</p>
+                </div>
+                
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-pen-fancy text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Content Marketing</h3>
+                    <p class="text-gray-600 text-center">Strategic content creation that engages your audience and builds brand authority.</p>
+                </div>
+                
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-hashtag text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Social Media Marketing</h3>
+                    <p class="text-gray-600 text-center">Strategic social media management and growth strategies tailored to your business goals.</p>
+                </div>
+                
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-chart-line text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Marketing Analytics</h3>
+                    <p class="text-gray-600 text-center">Data-driven insights and performance tracking to optimize your marketing investments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section id="offers" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Special Offers</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Limited-time packages designed to jumpstart your marketing</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Starter Package -->
+                <div class="bg-white border-2 border-gray-200 rounded-xl shadow-sm overflow-hidden">
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">Starter</h3>
+                        <p class="text-gray-600 mb-4">Perfect for new businesses</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-gray-900">$999</span>
+                            <span class="text-gray-500">/month</span>
+                        </div>
+                        <ul class="space-y-3 text-gray-600 mb-8">
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-500 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                1 Social Media Platform
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-500 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                4 Blog Posts/Month
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-500 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                Basic SEO Setup
+                            </li>
+                            <li class="flex items-center text-gray-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                                </svg>
+                                No Paid Ads
+                            </li>
+                        </ul>
+                        <a href="#consultation" class="block w-full px-4 py-2 border border-blue-600 text-blue-600 text-center font-medium rounded-md hover:bg-blue-50 transition">Get Started</a>
+                    </div>
+                </div>
+                
+                <!-- Growth Package (Popular) -->
+                <div class="relative bg-white border-2 border-blue-600 rounded-xl shadow-lg overflow-hidden transform scale-105">
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">Growth</h3>
+                        <p class="text-gray-600 mb-4">Our most popular package</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-gray-900">$2,499</span>
+                            <span class="text-gray-500">/month</span>
+                        </div>
+                        <ul class="space-y-3 text-gray-600 mb-8">
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-500 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                3 Social Media Platforms
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-500 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                8 Blog Posts/Month
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-500 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                Advanced SEO Strategy
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-500 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                $1,000 Ad Credit
+                            </li>
+                        </ul>
+                        <a href="#consultation" class="block w-full px-4 py-2 bg-blue-600 text-white text-center font-medium rounded-md hover:bg-blue-700 transition">Get Started</a>
+                    </div>
+                </div>
+                
+                <!-- Enterprise Package -->
+                <div class="bg-white border-2 border-gray-200 rounded-xl shadow-sm overflow-hidden">
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">Enterprise</h3>
+                        <p class="text-gray-600 mb-4">For established businesses</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-gray-900">$5,999</span>
+                            <span class="text-gray-500">/month</span>
+                        </div>
+                        <ul class="space-y-3 text-gray-600 mb-8">
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-500 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                All Social Media Platforms
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-500 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                16 Blog Posts/Month
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-500 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                Premium SEO Package
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-500 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                $5,000 Ad Credit
+                            </li>
+                        </ul>
+                        <a href="#consultation" class="block w-full px-4 py-2 border border-blue-600 text-blue-600 text-center font-medium rounded-md hover:bg-blue-50 transition">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Past Clients Section -->
+    <section id="clients" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Our Valued Clients</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">We've helped businesses across industries achieve remarkable growth</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
+                <div class="client-logo p-4 filter grayscale hover:grayscale-0 transition duration-300">
+                    <img src="https://placehold.co/200x100" alt="Tech startup logo with modern typography and orange color scheme" class="w-full h-auto">
+                </div>
+                <div class="client-logo p-4 filter grayscale hover:grayscale-0 transition duration-300">
+                    <img src="https://placehold.co/200x100" alt="Healthcare company logo with blue cross symbol and professional typography" class="w-full h-auto">
+                </div>
+                <div class="client-logo p-4 filter grayscale hover:grayscale-0 transition duration-300">
+                    <img src="https://placehold.co/200x100" alt="E-commerce brand logo with shopping bag icon and bold purple design" class="w-full h-auto">
+                </div>
+                <div class="client-logo p-4 filter grayscale hover:grayscale-0 transition duration-300">
+                    <img src="https://placehold.co/200x100" alt="Financial services firm logo with shield emblem and dark green colors" class="w-full h-auto">
+                </div>
+                <div class="client-logo p-4 filter grayscale hover:grayscale-0 transition duration-300">
+                    <img src="https://placehold.co/200x100" alt="Education technology company logo with book icon and deep blue colors" class="w-full h-auto">
+                </div>
+                <div class="client-logo p-4 filter grayscale hover:grayscale-0 transition duration-300">
+                    <img src="https://placehold.co/200x100" alt="Fashion retailer logo with minimalist typography and black and white design" class="w-full h-auto">
+                </div>
+                <div class="client-logo p-4 filter grayscale hover:grayscale-0 transition duration-300">
+                    <img src="https://placehold.co/200x100" alt="Restaurant chain logo with fork and knife symbol and warm red colors" class="w-full h-auto">
+                </div>
+                <div class="client-logo p-4 filter grayscale hover:grayscale-0 transition duration-300">
+                    <img src="https://placehold.co/200x100" alt="Industrial manufacturer logo with gear icon and strong metal gray tones" class="w-full h-auto">
+                </div>
+            </div>
+            
+            <div class="mt-16">
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="bg-white p-8 rounded-xl shadow-md">
+                        <div class="flex items-start mb-6">
+                            <img src="https://placehold.co/100x100" alt="Tech company CEO portrait with professional attire and confident expression" class="w-16 h-16 rounded-full object-cover mr-4">
+                            <div>
+                                <div class="flex items-center">
+                                    <div class="text-yellow-400 mr-1">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                                <h4 class="font-semibold">Sarah Thompson</h4>
+                                <p class="text-sm text-gray-500">CEO, TechStart Inc.</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600">"GrowthPulse transformed our digital presence. In just 6 months, they increased our qualified leads by 240% while reducing our cost per acquisition by 35%. Their strategic approach to marketing is truly data-driven and results-oriented."</p>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-xl shadow-md">
+                        <div class="flex items-start mb-6">
+                            <img src="https://placehold.co/100x100" alt="E-commerce founder portrait with stylish glasses and friendly smile" class="w-16 h-16 rounded-full object-cover mr-4">
+                            <div>
+                                <div class="flex items-center">
+                                    <div class="text-yellow-400 mr-1">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                                <h4 class="font-semibold">James Rodriguez</h4>
+                                <p class="text-sm text-gray-500">Founder, UrbanStyle</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600">"We've worked with several agencies before, but none delivered like GrowthPulse. Their omni-channel approach to our e-commerce marketing increased our revenue by 158% year-over-year. The team is responsive, creative, and truly understands conversion optimization."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Why Choose GrowthPulse?</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">We deliver measurable results through strategic marketing expertise</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="benefit-item p-6 border border-gray-200 rounded-lg hover:shadow-md transition duration-300">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4 benefit-icon transition duration-300">
+                        <i class="fas fa-chart-pie text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Data-Driven Strategies</h3>
+                    <p class="text-gray-600">We base every decision on meticulous data analysis, not guesswork, to optimize your marketing performance.</p>
+                </div>
+                
+                <div class="benefit-item p-6 border border-gray-200 rounded-lg hover:shadow-md transition duration-300">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4 benefit-icon transition duration-300">
+                        <i class="fas fa-user-tie text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Dedicated Account Team</h3>
+                    <p class="text-gray-600">Get direct access to our marketing experts who understand your business inside and out.</p>
+                </div>
+                
+                <div class="benefit-item p-6 border border-gray-200 rounded-lg hover:shadow-md transition duration-300">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4 benefit-icon transition duration-300">
+                        <i class="fas fa-lightbulb text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Transparent Reporting</h3>
+                    <p class="text-gray-600">Clear, insightful reports that show exactly where your marketing dollars are going and what results they're delivering.</p>
+                </div>
+                
+                <div class="benefit-item p-6 border border-gray-200 rounded-lg hover:shadow-md transition duration-300">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4 benefit-icon transition duration-300">
+                        <i class="fas fa-rocket text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Scalable Solutions</h3>
+                    <p class="text-gray-600">We design marketing systems that grow with your business, from startup to enterprise level.</p>
+                </div>
+                
+                <div class="benefit-item p-6 border border-gray-200 rounded-lg hover:shadow-md transition duration-300">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4 benefit-icon transition duration-300">
+                        <i class="fas fa-shield-alt text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Full-Funnel Approach</h3>
+                    <p class="text-gray-600">We optimize every stage of the customer journey from awareness to conversion and retention.</p>
+                </div>
+                
+                <div class="benefit-item p-6 border border-gray-200 rounded-lg hover:shadow-md transition duration-300">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4 benefit-icon transition duration-300">
+                        <i class="fas fa-cogs text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Cutting-Edge Technology</h3>
+                    <p class="text-gray-600">We leverage the latest marketing technologies and automation tools to maximize efficiency and results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="consultation" class="py-20 bg-blue-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold mb-6">Ready to Grow Your Business?</h2>
+            <p class="text-xl mb-8 max-w-3xl mx-auto opacity-90">Schedule your free 30-minute consultation with our marketing experts today.</p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="#contact" class="px-8 py-3 bg-white text-blue-600 font-medium rounded-lg hover:bg-gray-100 transition">Contact Us</a>
+                <a href="tel:+18005551234" class="px-8 py-3 border-2 border-white text-white font-medium rounded-lg hover:bg-blue-700 transition">
+                    <i class="fas fa-phone mr-2"></i> (800) 555-1234
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Get In Touch</h2>
+                    <p class="text-gray-600 mb-8">Have questions about our services or ready to discuss your marketing needs? Fill out the form or contact us directly.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="h-6 w-6 rounded-full bg-blue-100 flex items-center justify-center">
+                                    <i class="fas fa-map-marker-alt text-blue-600 text-xs"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-sm font-semibold text-gray-900">Our Office</h4>
+                                <p class="text-sm text-gray-600">123 Marketing Ave, Suite 500<br>San Francisco, CA 94107</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="h-6 w-6 rounded-full bg-blue-100 flex items-center justify-center">
+                                    <i class="fas fa-envelope text-blue-600 text-xs"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-sm font-semibold text-gray-900">Email Us</h4>
+                                <p class="text-sm text-gray-600">hello@growthpulse.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="h-6 w-6 rounded-full bg-blue-100 flex items-center justify-center">
+                                    <i class="fas fa-phone text-blue-600 text-xs"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-sm font-semibold text-gray-900">Call Us</h4>
+                                <p class="text-sm text-gray-600">(800) 555-1234</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="text-sm font-semibold text-gray-900 mb-3">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-600 hover:text-blue-600">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="text-gray-600 hover:text-blue-600">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="text-gray-600 hover:text-blue-600">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="text-gray-600 hover:text-blue-600">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="bg-white p-8 rounded-xl shadow-md">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-6">Send Us a Message</h3>
+                        <form class="space-y-4">
+                            <div>
+                                <label for="contact-name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                                <input type="text" id="contact-name" name="name" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2 border">
+                            </div>
+                            
+                            <div>
+                                <label for="contact-email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                                <input type="email" id="contact-email" name="email" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2 border">
+                            </div>
+                            
+                            <div>
+                                <label for="contact-phone" class="block text-sm font-medium text-gray-700">Phone Number</label>
+                                <input type="tel" id="contact-phone" name="phone" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2 border">
+                            </div>
+                            
+                            <div>
+                                <label for="contact-service" class="block text-sm font-medium text-gray-700">Service Interested In</label>
+                                <select id="contact-service" name="service" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2 border">
+                                    <option value="">Select a service</option>
+                                    <option value="seo">SEO & Content Marketing</option>
+                                    <option value="ppc">PPC & Digital Advertising</option>
+                                    <option value="social">Social Media Marketing</option>
+                                    <option value="email">Email Marketing</option>
+                                    <option value="full">Full-Service Marketing</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label for="contact-message" class="block text-sm font-medium text-gray-700">Message</label>
+                                <textarea id="contact-message" name="message" rows="4" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2 border"></textarea>
+                            </div>
+                            
+                            <div>
+                                <button type="submit" class="w-full inline-flex justify-center py-2 px-4 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+                                    Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">GrowthPulse</h3>
+                    <p class="text-gray-400">Data-driven marketing solutions for businesses of all sizes looking to scale their growth.</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">SEO & Content</a></li>
+                        <li><a href="#" class="hover:text-white">PPC Advertising</a></li>
+                        <li><a href="#" class="hover:text-white">Social Media</a></li>
+                        <li><a href="#" class="hover:text-white">Email Marketing</a></li>
+                        <li><a href="#" class="hover:text-white">Marketing Analytics</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">About Us</a></li>
+                        <li><a href="#" class="hover:text-white">Our Team</a></li>
+                        <li><a href="#" class="hover:text-white">Careers</a></li>
+                        <li><a href="#" class="hover:text-white">Blog</a></li>
+                        <li><a href="#" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Legal</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="mt-12 pt-8 border-t border-gray-800 text-center text-gray-400 text-sm">
+                <p>© 2023 GrowthPulse Marketing. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        }
+        
+        // Admin modal functionality
+        const adminLoginBtn = document.getElementById('adminLoginBtn');
+        const adminLoginBtnMobile = document.getElementById('adminLoginBtnMobile');
+        const adminModal = document.getElementById('adminModal');
+        
+        function openAdminModal() {
+            adminModal.classList.remove('hidden');
+        }
+        
+        function closeAdminModal() {
+            adminModal.classList.add('hidden');
+        }
+        
+        adminLoginBtn.addEventListener('click', openAdminModal);
+        adminLoginBtnMobile.addEventListener('click', openAdminModal);
+        
+        // Admin login form submission
+        const adminLoginForm = document.getElementById('adminLoginForm');
+        const adminDashboard = document.getElementById('adminDashboard');
+        
+        adminLoginForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            // In a real app, you would verify credentials here
+            adminLoginForm.style.display = 'none';
+            adminDashboard.classList.remove('hidden');
+        });
+        
+        // Property form submission
+        const propertyForm = document.getElementById('propertyForm');
+        const uploadStatus = document.getElementById('uploadStatus');
+        const statusMessage = document.getElementById('statusMessage');
+        
+        propertyForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            // In a real app, you would upload files and data here
+            statusMessage.textContent = 'Property uploaded successfully!';
+            uploadStatus.classList.remove('hidden');
+            
+            // Reset form
+            setTimeout(() => {
+                propertyForm.reset();
+                uploadStatus.classList.add('hidden');
+            }, 3000);
+        });
+        
+        function logoutAdmin() {
+            adminDashboard.classList.add('hidden');
+            adminLoginForm.style.display = 'block';
+            propertyForm.reset();
+            uploadStatus.classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
